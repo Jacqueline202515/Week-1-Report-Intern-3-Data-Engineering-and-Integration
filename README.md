@@ -1,5 +1,6 @@
 # Week-1-Report-Intern-3-Data-Engineering-and-Integration
-Week 1 of the Swatcloud College Outreach Analytics Internship. This project documents the source data inventory, identifies key entities and data granularity, and establishes the foundation for database design, shared IDs, data integration, and quality control across U.S. and Canadian institutions.
+Week 1 of the Swatcloud College Outreach Analytics Internship. 
+This project documents the source data inventory, identifies key entities and data granularity, and establishes the foundation for database design, shared IDs, data integration, and quality control across U.S. and Canadian institutions.
 This week my task was to design the shared data model that the rest of the team will load data into and build on. The specification asked me for an entity relationship diagram, shared IDs, source metadata and record-grain rules. This report explains how I approached the design, presents the diagram, and sets out the IDs, metadata and rules I defined.
 I based the model on the synthetic starter data Swatcloud College provided: nine CSV files and a README. All records in those files are fictional, so I treated them as practice data and not as market estimates.
 2.Design approach
